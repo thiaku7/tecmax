@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "408194697619",
+    "project_id": "tecmax-5fe4a",
+    "storage_bucket": "tecmax-5fe4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408194697619:android:808590d437221db00f8066",
+        "android_client_info": {
+          "package_name": "com.tecmax.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsEK4p-ePCdpfpUcDRBgFeQbkhkNb8Unw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
